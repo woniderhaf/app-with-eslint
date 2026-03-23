@@ -1,8 +1,24 @@
 {
   "extends": "@react-native/typescript-config",
   "compilerOptions": {
-    "types": ["jest"]
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "types": ["jest"],
+    "baseUrl": "./src",
+    "paths": {
+      "@domain": ["domain"],
+      "@domain/*": ["domain/*/index.ts"],
+      "@core": ["core"],
+      "@core/*": ["core/*/index.ts"],
+      "@data": ["data"],
+      "@data/*": ["data/*/index.ts"],
+      "@presentation": ["presentation"],
+      "@presentation/*": ["presentation/*/index.ts"],
+      "@infrastructure": ["infrastructure"],
+      "@infrastructure/*": ["infrastructure/*/index.ts"],
+
+    }
   },
   "include": ["**/*.ts", "**/*.tsx"],
-  "exclude": ["**/node_modules", "**/Pods"]
+  "exclude": ["**/node_modules", "**/Pods"],
 }

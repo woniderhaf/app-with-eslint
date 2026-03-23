@@ -1,3 +1,3 @@
-import { includeRepositoryInDiContainer } from './repository.ts';
+import { repositoryIOC } from './repositoryIOC.ts';
 
-export { includeRepositoryInDiContainer };
+export { repositoryIOC };

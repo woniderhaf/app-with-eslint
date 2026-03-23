@@ -1,8 +1,8 @@
 import { Root } from '@presentation';
 import { DIProvider } from '@core/di';
-import { getAppDIContainer } from './src/di';
+import { getAppDIC } from './src/di';
 
-const container = getAppDIContainer();
+const container = getAppDIC();
 
 function App() {
   return (

@@ -1,3 +1,3 @@
-import { getAppDIContainer } from './getAppDIContainer';
+import { getAppDIC } from './getAppDIC.ts';
 
-export { getAppDIContainer };
+export { getAppDIC };

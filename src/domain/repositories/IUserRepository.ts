@@ -1,10 +1,6 @@
-import { ServiceIdentifier } from 'inversify';
 
 export interface IUserRepository {
   getProfile(): string;
 }
 
-export namespace IUserRepository  {
-    export const $: ServiceIdentifier<IUserRepository> = Symbol("IUserRepository")
-}
-
+export const IUserRepository: Identifier<IUserRepository>  = Symbol.for("IUserRepository")

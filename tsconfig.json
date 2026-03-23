@@ -13,10 +13,11 @@
       "@data": ["data"],
       "@data/*": ["data/*/index.ts"],
       "@presentation": ["presentation"],
+      "@presentation/di": ["presentation/di.ts"],
       "@presentation/*": ["presentation/*/index.ts"],
       "@infrastructure": ["infrastructure"],
       "@infrastructure/*": ["infrastructure/*/index.ts"],
-
+      "@di": ["di"]
     }
   },
   "include": ["**/*.ts", "**/*.tsx"],

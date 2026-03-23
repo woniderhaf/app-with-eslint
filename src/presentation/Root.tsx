@@ -1,15 +1,15 @@
-import { Text, View } from 'react-native';
-import { useDIContainer } from '@core/di';
-import { IUserRepository } from '@domain/repositories';
+import { DIProvider } from './di.ts';
+import { getAppDIC } from '@di';
+import Screen from './screen.tsx';
 
+const container = getAppDIC();
 const Root = () => {
-  const di = useDIContainer();
-  const { getProfile } = di.get(IUserRepository);
+  // const di = useDIContainer();
+  // const { getProfile } = di.get(IUserRepository);
   return (
-    <View>
-      <Text>Hello world</Text>
-      <Text>{getProfile()}</Text>
-    </View>
+    <DIProvider container={container}>
+      <Screen/>
+    </DIProvider>
   );
 };
 

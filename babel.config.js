@@ -11,6 +11,7 @@ module.exports = {
           '@core':'./src/core',
           '@infrastructure':'./src/infrastructure',
           '@presentation':'./src/presentation',
+          '@di':'./src/di',
         }
       }
       ]

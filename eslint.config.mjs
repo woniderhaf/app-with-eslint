@@ -64,15 +64,8 @@ export default defineConfig([
             {
               target: './src/presentation',
               from: './src',
-              except: [
-                './presentation',
-                './domain',
-                './core',
-                './data',
-                './di',
-              ],
-              message:
-                'В Presentation импорт разрешен из: domain, core, data, di',
+              except: ['./presentation', './domain', './core', './data'],
+              message: 'В Presentation импорт разрешен из: domain, core, data',
             },
           ],
         },

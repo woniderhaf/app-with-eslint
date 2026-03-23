@@ -1,5 +1,3 @@
-import { DIContext } from './DIContext.ts';
-import DIProvider from './DIProvider';
-import { useDIContainer } from './useDIContainer.ts';
+import { createDIContext } from './createDIContext.tsx';
 
-export { DIContext, DIProvider, useDIContainer };
+export { createDIContext };
